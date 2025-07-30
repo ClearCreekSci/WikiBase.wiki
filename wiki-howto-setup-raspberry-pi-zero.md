@@ -1,3 +1,10 @@
+
+## Setting up the Raspberry Pi Zero
+
+The Raspberry Pi requires some setup before it is able to be used for Clear Creek Scientific applications. General instructions for multiple types of Raspberry Pi can be found on the [official Raspberry Pi website](https://www.raspberrypi.com/documentation/computers/getting-started.html). You may find those instructions useful as you go through the specific instructions that follow:
+
+In addition to the Raspberry Pi Zero, you will need the following equipment:
+
 |Manufacturer|Model|Description|Quantity|Example|
 |------------|-----|-----------|--------|-------|
 |Raspberry Pi|12.5 W|Micro USB Power Supply (or equivalent)|1|https://www.raspberrypi.com/products/micro-usb-power-supply/|
@@ -5,9 +12,6 @@
 |Multiple|USB A to USB Micro B|USB converter to connect Raspberry Pi to standard PC keyboard|1|https://www.microconnectors.com/usb-a-female-to-usb-micro-b-male-2-0-adapter-otg/|
 |Multiple|USB to Micro SD|Adapter to read Micro SD card through USB|1|https://www.newegg.com/wavlink-cr3002-2-in-1/p/0DS-00AV-00004|
 
-## Setting up the Raspberry Pi
-
-The Raspberry Pi requires some setup before it is able to be used in the Clear Creek Scientific WeatherStation. General instructions for multiple types of Raspberry Pi can be found on the [official Raspberry Pi website](https://www.raspberrypi.com/documentation/computers/getting-started.html). Specific instructions for the WeatherStation follow:
 
 Perform the following steps:
 
@@ -19,9 +23,27 @@ Perform the following steps:
 
 ### Install an Operating System on The SD Card
 
-#### With Windows as Host
+The first step is to install an operating system on the SD card so the Raspberry Pi has something to boot.
 
-#### With Linux as Host
+#### With Windows, Mac or Debian Linux as Host
+* Download the [Raspberry Pi Imager application](https://www.raspberrypi.com/software/)
+* Run the installer to install the application
+* Run the application
+* Select "Raspberry Pi Zero" for the Raspberry Pi Device
+* Select "Raspberry Pi OS Lite (32-bit)" for the Operating System (you may have to look under "Raspberry Pi OS (other)"
+* Insert the SD card into the computer
+* Select the inserted SD card for Storage
+* Click "NEXT"
+* Select "Edit Settings" when asked
+* Choose a hostname for the Raspberry Pi. The name can't contain any punctuation or spaces, other than a hyphen '-'. This will be the name that shows up when searching for the Raspberry Pi with a Bluetooth scan. Make the name something you'll remember, like "weather-station".
+* Choose a user name and password. Traditionally, Clear Creek Scientific devices have the user name "pi" and the password "MeasureYourWorld". Once you choose a name and password, select some method for remembering it, or you will have to repeat the above steps.
+* Configure the wireless LAN to match your local wifi settings, including the country code.
+* If desired, set the other values
+* Save your changes
+* Click through the rest of the questions to write the new operating system to the SD card.
+
+
+#### With other Linux as Host
 
 
 ### Setup External Keyboard and Monitor
