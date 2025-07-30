@@ -5,7 +5,6 @@ The two diagrams below indicate how the pins on the Raspberry Pi Zero should be 
 
 ### With Adafruit STEMMA QT/Qwiic Cable
 ```
------------------------------------
 
                  +---------------------------------------+
                  |               BME280                  |
