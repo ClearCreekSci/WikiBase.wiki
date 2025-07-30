@@ -1,5 +1,6 @@
 |Manufacturer|Model|Description|Quantity|Example|
 |------------|-----|-----------|--------|-------|
+|Raspberry Pi|12.5 W|Micro USB Power Supply (or equivalent)|1|https://www.raspberrypi.com/products/micro-usb-power-supply/|
 |Multiple|Mini HDMI to HDMI|Video cable to connect Raspberry Pi to PC|1|https://www.raspberrypi.com/products/standard-hdmi-a-male-to-mini-hdmi-c-male-cable/|
 |Multiple|USB A to USB Micro B|USB converter to connect Raspberry Pi to standard PC keyboard|1|https://www.microconnectors.com/usb-a-female-to-usb-micro-b-male-2-0-adapter-otg/|
 |Multiple|USB to Micro SD|Adapter to read Micro SD card through USB|1|https://www.newegg.com/wavlink-cr3002-2-in-1/p/0DS-00AV-00004|
