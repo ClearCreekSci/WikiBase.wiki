@@ -56,11 +56,13 @@ You will need a PC keyboard and monitor plus the optional adapters mentioned abo
 ### Setup SSH server on Raspberry Pi
 
 Plug the power supply into the Raspberry Pi and wait for it to boot. You should see the Linux startup messages scrolling on the monitor. When the login prompt appears, enter the credentials you previously configured. Once you have logged in, run the following command:
+
 `> sudo raspi-config`
 
 You should see a text-based menu pop up. Use the arrow keys and the enter on the attached keyboard to choose "Interface Options", then select "SSH". Answer "Yes". Once the main menu has returned, arrow down to the "Finish" option and press enter.
 
 Once you are back at the command prompt, you can verify that the ssh server is running by typing the following:
+
 `> ps -e | grep ssh`
 
 If you see a line similar to the following, the ssh server is running:
