@@ -32,7 +32,7 @@ You will need a PC keyboard and monitor plus the adapters mentioned above to con
 
 ## Install an Operating System on The SD Card
 
-The first step is to install an operating system on the SD card so the Raspberry Pi has something to boot. Insert the micro SD card into the USB adapter and insert the USB adapter into a free USB slot on the computer.
+The next step is to install an operating system on the SD card so the Raspberry Pi has something to boot. Insert the micro SD card into the USB adapter and insert the USB adapter into a free USB slot on the computer.
 
 ### With Windows, Mac or Debian Linux on PC
 * Download the [Raspberry Pi Imager application](https://www.raspberrypi.com/software/)
