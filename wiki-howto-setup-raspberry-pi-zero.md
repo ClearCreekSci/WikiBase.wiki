@@ -46,7 +46,7 @@ The first step is to install an operating system on the SD card so the Raspberry
 
 ### With other Linux or Unix on PC
 
-Run dmesg to see to which device the sd card is assigned. Some distributions require you to run dmesg as root. You should see something similar to the following:
+Run the `dmesg` command to see to which device the sd card is assigned. Some distributions require you to run dmesg as root. You should see something similar to the following:
 
 ```
 [1561490.583390] usb-storage 2-1.5:1.0: USB Mass Storage device detected
@@ -66,15 +66,15 @@ The above lines indicate that the micro SD card is assigned to `/dev/sdg`. Your 
 
 Download the [Raspberry Pi OS Lite 32-bit](https://www.raspberrypi.com/software/operating-systems/) image from the Raspberry Pi web site.
 
-Run the command `> mount` and look through the output to see if the device to which your SD card was assigned is listed. New cards, without an operating system, should not show up in the list. If you do see your SD card in the list, unmount it using the following command:
+Run the command `mount` and look through the output to see if the device to which your SD card was assigned is listed. New cards, without an operating system, should not show up in the list. If you do see your SD card in the list, unmount it using the following command:
 
-`> umount <device name>`
+`umount <device name>`
 
 where `<device name>` is `/dev/` followed by the name you observed when running dmesg.
 
 From the directory to which you downloaded the Raspberry Pi image, run the following command to copy the image to the micro SD card:
 
-`> dd if=<image file name> of=<device name> status=progress`
+`dd if=<image file name> of=<device name> status=progress`
 
 where `<image file name>` is the name of the file you downloaded and `<device name>` is `/dev/` followed by the name you observed when running dmesg.
 
