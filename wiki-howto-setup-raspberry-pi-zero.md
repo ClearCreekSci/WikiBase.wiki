@@ -1,5 +1,5 @@
 
-## Setting up the Raspberry Pi Zero
+# Setting up the Raspberry Pi Zero
 
 The Raspberry Pi requires some setup before it is able to be used for Clear Creek Scientific applications. You will need another computer to do this. General instructions for multiple types of Raspberry Pi can be found on the [official Raspberry Pi website](https://www.raspberrypi.com/documentation/computers/getting-started.html). You may find those instructions useful as you go through the specific instructions that follow:
 
@@ -22,13 +22,12 @@ Perform the following steps:
 * [Plug in the Power Cord](#plug-in-the-power-cord)
 * [Setup SSH Server](#setup-ssh-server-on-raspberry-pi)
 * [Setup SSH Client](#setup-ssh-client-on-pc)
-* [Customize settings](#customize-settings)
 
-### Install an Operating System on The SD Card
+## Install an Operating System on The SD Card
 
 The first step is to install an operating system on the SD card so the Raspberry Pi has something to boot.
 
-#### With Windows, Mac or Debian Linux on PC
+### With Windows, Mac or Debian Linux on PC
 * Download the [Raspberry Pi Imager application](https://www.raspberrypi.com/software/)
 * Run the installer to install the application
 * Run the application
@@ -39,21 +38,21 @@ The first step is to install an operating system on the SD card so the Raspberry
 * Click "NEXT"
 * Select "Edit Settings" when asked
 * Choose a hostname for the Raspberry Pi. The name can't contain any punctuation or spaces, other than a hyphen '-'. This will be the name that shows up when searching for the Raspberry Pi with a Bluetooth scan. Make the name something you'll remember, like "weather-station".
-* Choose a user name and password. Traditionally, Clear Creek Scientific devices have the user name "pi" and the password "MeasureYourWorld". Once you choose a name and password, select some method for remembering it, or you will have to repeat the above steps.
+* Choose a user name and password. We suggest using a strong password for security and storing the user name and password in a secure location in case you forget them and have to repeat the above steps.
 * Configure the wireless LAN to match your local wifi settings, including the country code.
 * If desired, set the other values
 * Save your changes
 * Click through the rest of the questions to write the new operating system to the SD card.
 
 
-#### With other Linux or Unix on PC
+### With other Linux or Unix on PC
 
 
-### Setup External Keyboard and Monitor
+## Setup External Keyboard and Monitor
 
 You will need a PC keyboard and monitor plus the optional adapters mentioned above to connect to the Raspberry Pi. Use the HDMI adapter to connect the mini-HDMI port on the Raspberry Pi Zero to the HDMI port on the PC monitor. Use the USB adapter to connect one of the USB micro B ports to the external keyboard monitor. The other USB micro B port will be used with the power adapter to power on the Raspberry Pi Zero.
 
-### Setup SSH server on Raspberry Pi
+## Setup SSH server on Raspberry Pi
 
 Plug the power supply into the Raspberry Pi and wait for it to boot. You should see the Linux startup messages scrolling on the monitor. When the login prompt appears, enter the credentials you previously configured. Once you have logged in, run the following command:
 
@@ -90,7 +89,7 @@ You should see output similar to the following:
        valid_lft forever preferred_lft forever192.168.200.67
 ```
 
-Make a note of the "inet" address under wlan0. In the example above, the address is `192.168.200.67`. Your address will most likely be different. You will need this address later when connecting to the Raspberry Pi with ssh.
+Make a note of the IP (inet) address under wlan0. In the example above, the IP address is `192.168.200.67`. Your address will most likely be different. You will need this address later when connecting to the Raspberry Pi with ssh.
 
 
 _NOTE_
@@ -106,17 +105,21 @@ If you are not in the United Kingdom (UK) and you are surprised that some of the
 * When the main menu returns, select Finish
 
 
-### Setup SSH client on PC
+## Setup SSH client on PC
 
 If you haven't already got SSH client software on the PC you are using to configure the Raspberry Pi, you will have to install it. How that is done depends on the operating system you use.
 
-#### With Windows on PC
+### With Windows on PC
 
 Windows doesn't come with a built-in SSH client, so one needs to be installed. We suggest either downloading and installing [Putty](https://www.putty.org/) or activating the Windows Subsytem for Linux (WSL) to use the native SSH client contained therein.
 
-##### Using PuTTY
+#### Using PuTTY
 
-##### Using WSL
+* Download the [PuTTY installation software](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+* Run the installer
+* Once PuTTY is installed, you can connect to the Raspberry Pi by running the newly installed application. In the dialog box that appears, type the IP address in the box named "Host Name (or IP address)". Click the "Open" button. When asked to login, use the credentials that you previously configured. The terminal you log into will allow you to run commands on the Raspberry Pi. Type `exit` to close the connection and the terminal window.
+
+#### Using WSL
 
 * [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
 * In a command prompt, run wsl
@@ -124,13 +127,21 @@ Windows doesn't come with a built-in SSH client, so one needs to be installed. W
 
 `> ssh <user name>@<ip address>`
 
-where <user name> is the user name you previously chose, and <ip address> is the ip address you noted above.
+where `<user name>` is the user name you previously chose, and `<ip address>` is the ip address you noted above.
+The Raspberry Pi will ask for your password. Once you successfully log in, the commands you type will run on the Raspberry Pi. Type `exit` to return to the WSL prompt on the Windows computer.
 
-#### With Linux as Host
+### With Linux on PC
 
-### Plug in the Power Cord
+Most Linux distributions come with an ssh client already installed. Run the following command to connect to the 
+Raspberry Pi:
 
-If you haven't already done so, plug in the power adapter and connect the USB micro B cable to the second USB micro B port on the Raspberry Pi. You should see a green LED start to blink on the Pi. If you connected and external monitor to the Pi, you should see information on the screen as the Pi boots up. If you don't have a monitor, wait approximately two minutes to allow the Pi to start.
+`> ssh <user name>@<ip address>`
 
+where `<user name>` is the user name you previously chose, and `<ip address>` is the ip address you noted above.
 
-### Customize Settings
+If ssh is not installed, consult the documentation for your distribution for instructions on setting up ssh.
+
+# Conclusion
+
+Congratulations! Your Raspberry Pi is now ready to install the Clear Creek Scientific software of your choice.
+
