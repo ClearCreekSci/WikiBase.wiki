@@ -64,7 +64,7 @@ Run dmesg to see to which device the sd card is assigned. Some distributions req
 
 The above lines indicate that the micro SD card is assigned to `/dev/sdg`. Your SD card may be assigned to a different device name
 
-Download the (Raspberry Pi OS Lite 32-bit)[https://www.raspberrypi.com/software/operating-systems/] image from the Raspberry Pi web site.
+Download the [Raspberry Pi OS Lite 32-bit\(https://www.raspberrypi.com/software/operating-systems/) image from the Raspberry Pi web site.
 
 Run the command `> mount` and look through the output to see if the device to which your SD card was assigned is listed. New cards, without an operating system, should not show up in the list. If you do see your SD card in the list, unmount it using the following command:
 
