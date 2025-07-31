@@ -27,7 +27,7 @@ Perform the following steps:
 
 ## Setup External Keyboard and Monitor
 
-You will need a PC keyboard and monitor plus the optional adapters mentioned above to connect to the Raspberry Pi. Use the HDMI adapter to connect the mini-HDMI port on the Raspberry Pi Zero to the HDMI port on the PC monitor. Use the USB adapter to connect one of the USB micro B ports to the external keyboard monitor. The other USB micro B port will be used with the power adapter to power on the Raspberry Pi Zero.
+You will need a PC keyboard and monitor plus the adapters mentioned above to connect to the Raspberry Pi. Use the HDMI adapter to connect the mini-HDMI port on the Raspberry Pi Zero to the HDMI port on the PC monitor. Use the USB adapter to connect one of the USB micro B ports to the external keyboard monitor. The other USB micro B port will be used with the power adapter to power on the Raspberry Pi Zero.
 
 
 ## Install an Operating System on The SD Card
