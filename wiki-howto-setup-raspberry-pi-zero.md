@@ -17,11 +17,18 @@ Things you will need:
 
 Perform the following steps:
 
-* [Install an Operating System on the SD Card](#install-an-operating-system-on-the-sd-card)
 * [Setup External Keyboard and Monitor](#setup-external-keyboard-and-monitor)
+* [Install an Operating System on the SD Card](#install-an-operating-system-on-the-sd-card)
 * [Plug in the Power Cord](#plug-in-the-power-cord)
 * [Setup SSH Server](#setup-ssh-server-on-raspberry-pi)
 * [Setup SSH Client](#setup-ssh-client-on-pc)
+
+
+
+## Setup External Keyboard and Monitor
+
+You will need a PC keyboard and monitor plus the optional adapters mentioned above to connect to the Raspberry Pi. Use the HDMI adapter to connect the mini-HDMI port on the Raspberry Pi Zero to the HDMI port on the PC monitor. Use the USB adapter to connect one of the USB micro B ports to the external keyboard monitor. The other USB micro B port will be used with the power adapter to power on the Raspberry Pi Zero.
+
 
 ## Install an Operating System on The SD Card
 
@@ -43,6 +50,7 @@ The first step is to install an operating system on the SD card so the Raspberry
 * Save your changes
 * Click through the rest of the questions to write the new operating system to the SD card.
 
+Once the operating system is written to the micro SD card, remove it from the PC and insert it into the Raspberry Pi.
 
 ### With other Linux or Unix on PC
 
@@ -66,6 +74,12 @@ The above lines indicate that the micro SD card is assigned to `/dev/sdg`. Your 
 
 Download the [Raspberry Pi OS Lite 32-bit](https://www.raspberrypi.com/software/operating-systems/) image from the Raspberry Pi web site.
 
+If the image name ends with `.xz`, decompress the image with the following command:
+
+`xz -d <image file name>`
+
+If xz is not installed in your distribution, or the image was compressed using a different format than xz, you will need to read your distribution documentation to see how to decompress the image.
+
 Run the command `mount` and look through the output to see if the device to which your SD card was assigned is listed. New cards, without an operating system, should not show up in the list. If you do see your SD card in the list, unmount it using the following command:
 
 `umount <device name>`
@@ -74,24 +88,39 @@ where `<device name>` is `/dev/` followed by the name you observed when running 
 
 From the directory to which you downloaded the Raspberry Pi image, run the following command to copy the image to the micro SD card:
 
-`dd if=<image file name> of=<device name> status=progress`
+`sudo dd if=<decompressed image file name> of=<device name> status=progress`
 
-where `<image file name>` is the name of the file you downloaded and `<device name>` is `/dev/` followed by the name you observed when running dmesg.
+where `<decompressed image file name>` is the name of the file you downloaded and decompressed and `<device name>` is `/dev/` followed by the name you observed when running dmesg.
+
+Once the operating system is written to the micro SD card, remove it from the PC and insert it into the Raspberry Pi.
+
+Plug the power supply into the Raspberry Pi and wait for it to boot. You should see various startup messages. Once it is booted, you should see a text-based configuration menu pop up. Use the arrow keys and the enter key on the attached keyboard to choose select a keyboard layout. If you want something other than a UK-based keyboard, select "Other" and click through the desired options. Note that after clicking OK, you may have to wait a minute while the Raspberry Pi configures the keyboard.
+
+After keyboard configuration, you should see a request for a user name. Enter your desired user name and select "Ok" to continue. You should then enter a password when asked. Verify the password when asked. We suggest using a strong password for security and storing the user name and password in a secure location in case you forget them and have to repeat the above steps.
+
+You will then be prompted to enter the newly chosen credentials to login into the Raspberry Pi. Enter the credentials and then run the following command:
+
+`sudo raspi-config`
+
+You should see a text-based menu pop up. Use the arrow keys and the enter key on the attached keyboard to choose "System Options", then select "Wireless LAN". At the next prompt, choose the proper country and select "Ok". Enter the SSID of your home wifi access point and then the passphrase when asked. On selecting "Ok", you will return to the main menu.
+
+Select "System Options" again, then select "Hostname". Follow the instructions given to enter a hostname. This will be the name that shows up when searching for the Raspberry Pi with a Bluetooth scan. Make the name something you'll remember, like "weather-station". On selecting "Ok", you will return to the main menu.
+
+Scroll down and select "Advanced Options". From there, choose "Expand Filesystem". After some messages are displayed, you should see a dialog indicating that the root partition has been resized and the filesystem will be enlarged on the next boot.
+
+Upon return to the main menu, select "Finish"
+
+Answer "Yes" when asked if you would like to reboot.
 
 
-
-
-## Setup External Keyboard and Monitor
-
-You will need a PC keyboard and monitor plus the optional adapters mentioned above to connect to the Raspberry Pi. Use the HDMI adapter to connect the mini-HDMI port on the Raspberry Pi Zero to the HDMI port on the PC monitor. Use the USB adapter to connect one of the USB micro B ports to the external keyboard monitor. The other USB micro B port will be used with the power adapter to power on the Raspberry Pi Zero.
 
 ## Setup SSH server on Raspberry Pi
 
-Plug the power supply into the Raspberry Pi and wait for it to boot. You should see the Linux startup messages scrolling on the monitor. When the login prompt appears, enter the credentials you previously configured. Once you have logged in, run the following command:
+If you haven't done so already, plug the power supply into the Raspberry Pi and wait for it to boot. You should see the Linux startup messages scrolling on the monitor. When the login prompt appears, enter the credentials you previously configured. Once you have logged in, run the following command:
 
-`> sudo raspi-config`
+`sudo raspi-config`
 
-You should see a text-based menu pop up. Use the arrow keys and the enter on the attached keyboard to choose "Interface Options", then select "SSH". Answer "Yes". Once the main menu has returned, arrow down to the "Finish" option and press enter.
+You should see a text-based menu pop up. Use the arrow keys and the enter key on the attached keyboard to choose "Interface Options", then select "SSH". Answer "Yes". Once the main menu has returned, arrow down to the "Finish" option and press enter.
 
 Once you are back at the command prompt, you can verify that the ssh server is running by typing the following:
 
