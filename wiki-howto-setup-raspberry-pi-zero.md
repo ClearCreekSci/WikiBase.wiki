@@ -9,8 +9,8 @@ Things you will need:
 |------------|-----|-----------|--------|-------|
 |Raspberry Pi|Zero WH or Zero 2 WH|Single-board computer with wireless and headers|1|https://www.microcenter.com/product/502843/raspberry-pi-zero-wh-with-pre-soldered-headers|
 |Raspberry Pi|12.5 W|Micro USB Power Supply (or equivalent)|1|https://www.raspberrypi.com/products/micro-usb-power-supply/|
-|Multiple|Additional Monitor|PC Monitor with HDMI connector for Raspberry Pi|1|https://www.microcenter.com/product/667603/acer-22cv1q-215-full-hd-(1920-x-1080)-100hz-led-monitor|
-|Multiple|Additional keyboard|Wired PC keyboard for Raspberry Pi|1|https://www.microcenter.com/product/690156/inland-ik-210-premium-keyboard|
+|Multiple|Additional Monitor|PC Monitor with HDMI connector to attach to Raspberry Pi|1|https://www.microcenter.com/product/667603/acer-22cv1q-215-full-hd-(1920-x-1080)-100hz-led-monitor|
+|Multiple|Additional keyboard|Wired PC keyboard to attach to Raspberry Pi|1|https://www.microcenter.com/product/690156/inland-ik-210-premium-keyboard|
 |Multiple|USB A to USB Micro B|USB converter to connect Raspberry Pi to standard PC keyboard|1|https://www.microconnectors.com/usb-a-female-to-usb-micro-b-male-2-0-adapter-otg/|
 |Multiple|USB to Micro SD|Adapter to read Micro SD card through USB|1|https://www.newegg.com/wavlink-cr3002-2-in-1/p/0DS-00AV-00004|
 
