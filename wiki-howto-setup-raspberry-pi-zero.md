@@ -1,7 +1,7 @@
 
 ## Setting up the Raspberry Pi Zero
 
-The Raspberry Pi requires some setup before it is able to be used for Clear Creek Scientific applications. General instructions for multiple types of Raspberry Pi can be found on the [official Raspberry Pi website](https://www.raspberrypi.com/documentation/computers/getting-started.html). You may find those instructions useful as you go through the specific instructions that follow:
+The Raspberry Pi requires some setup before it is able to be used for Clear Creek Scientific applications. You will need another computer to do this. General instructions for multiple types of Raspberry Pi can be found on the [official Raspberry Pi website](https://www.raspberrypi.com/documentation/computers/getting-started.html). You may find those instructions useful as you go through the specific instructions that follow:
 
 Things you will need:
 
@@ -9,7 +9,8 @@ Things you will need:
 |------------|-----|-----------|--------|-------|
 |Raspberry Pi|Zero WH or Zero 2 WH|Single-board computer with wireless and headers|1|https://www.microcenter.com/product/502843/raspberry-pi-zero-wh-with-pre-soldered-headers|
 |Raspberry Pi|12.5 W|Micro USB Power Supply (or equivalent)|1|https://www.raspberrypi.com/products/micro-usb-power-supply/|
-|Multiple|Mini HDMI to HDMI|Video cable to connect Raspberry Pi to PC|1|https://www.raspberrypi.com/products/standard-hdmi-a-male-to-mini-hdmi-c-male-cable/|
+|Multiple|Additional Monitor|PC Monitor with HDMI connector for Raspberry Pi|1|https://www.microcenter.com/product/667603/acer-22cv1q-215-full-hd-(1920-x-1080)-100hz-led-monitor|
+|Multiple|Additional keyboard|Wired PC keyboard for Raspberry Pi|1|https://www.microcenter.com/product/690156/inland-ik-210-premium-keyboard|
 |Multiple|USB A to USB Micro B|USB converter to connect Raspberry Pi to standard PC keyboard|1|https://www.microconnectors.com/usb-a-female-to-usb-micro-b-male-2-0-adapter-otg/|
 |Multiple|USB to Micro SD|Adapter to read Micro SD card through USB|1|https://www.newegg.com/wavlink-cr3002-2-in-1/p/0DS-00AV-00004|
 
@@ -19,14 +20,15 @@ Perform the following steps:
 * [Install an Operating System on the SD Card](#install-an-operating-system-on-the-sd-card)
 * [Setup External Keyboard and Monitor](#setup-external-keyboard-and-monitor)
 * [Plug in the Power Cord](#plug-in-the-power-cord)
-* [Setup SSH](#setup-ssh)
+* [Setup SSH Server](#setup-ssh-server-on-raspberry-pi)
+* [Setup SSH Client](#setup-ssh-client-on-pc)
 * [Customize settings](#customize-settings)
 
 ### Install an Operating System on The SD Card
 
 The first step is to install an operating system on the SD card so the Raspberry Pi has something to boot.
 
-#### With Windows, Mac or Debian Linux as Host
+#### With Windows, Mac or Debian Linux on PC
 * Download the [Raspberry Pi Imager application](https://www.raspberrypi.com/software/)
 * Run the installer to install the application
 * Run the application
@@ -44,24 +46,54 @@ The first step is to install an operating system on the SD card so the Raspberry
 * Click through the rest of the questions to write the new operating system to the SD card.
 
 
-#### With other Linux as Host
+#### With other Linux or Unix on PC
 
 
 ### Setup External Keyboard and Monitor
 
-This step is is technically optional, but makes customization of the Raspberry Pi easier to perform. You will need an extra PC keyboard and monitor plus the optional adapters mentioned in the bill of materials above. Use the HDMI adapter to connect the mini-HDMI port on the Raspberry Pi Zero to the HDMI port on the PC monitor. Use the USB adapter to connect one of the USB micro B ports to the external keyboard monitor. The other USB micro B port will be used with the power adapter to power on the Raspberry Pi Zero.
+You will need a PC keyboard and monitor plus the optional adapters mentioned above to connect to the Raspberry Pi. Use the HDMI adapter to connect the mini-HDMI port on the Raspberry Pi Zero to the HDMI port on the PC monitor. Use the USB adapter to connect one of the USB micro B ports to the external keyboard monitor. The other USB micro B port will be used with the power adapter to power on the Raspberry Pi Zero.
 
-### Setup SSH on Host
+### Setup SSH server on Raspberry Pi
 
-This step is needed to install the [WeatherStation software](https://github.com/ClearCreekSci/WeatherStation/tree/main/software) at a later time, but it is also necessary if you decide to not connect an external keyboard and monitor to the Raspberry Pi Zero.
+Plug the power supply into the Raspberry Pi and wait for it to boot. You should see the Linux startup messages scrolling on the monitor. When the login prompt appears, enter the credentials you previously configured. Once you have logged in, run the following command:
+`> sudo raspi-config`
 
-#### With Windows as Host
+You should see a text-based menu pop up. Use the arrow keys and the enter on the attached keyboard to choose "Interface Options", then select "SSH". Answer "Yes". Once the main menu has returned, arrow down to the "Finish" option and press enter.
 
-Windows doesn't come with a built-in SSH client, so one needs to be installed. We suggest either downloading and install [Putty](https://www.putty.org/) or activating the Windows Subsytem for Linux (WSL) to use the native SSH client contained therein.
+Once you are back at the command prompt, you can verify that the ssh server is running by typing the following:
+`> ps -e | grep ssh`
+
+If you see a line similar to the following, the ssh server is running:
+
+`964 ?       00:00:00 sshd`
+
+_NOTE_
+If you are not in the United Kingdom (UK) and you are surprised that some of the keys on the keyboard give you an unexpected value, do the following:
+* run `sudo raspi-config` again.
+* Select "Localisation Options"
+* Select "Keyboard" (this may take some time)
+* Select your keyboard model (Generic 101-key will almost always work)
+* Select "Other" when asked fro a Keyboard layout
+* Select your desired language/layout
+* Select a sub-language/layout if it asks
+* Click through the other options 
+* When the main menu returns, select Finish
+
+
+### Setup SSH client on PC
+
+If you haven't already got SSH client software on the PC you are using to configure the Raspberry Pi, you will have to install it. How that is done depends on the operating system you use.
+
+#### With Windows on PC
+
+Windows doesn't come with a built-in SSH client, so one needs to be installed. We suggest either downloading and installing [Putty](https://www.putty.org/) or activating the Windows Subsytem for Linux (WSL) to use the native SSH client contained therein.
 
 ##### Using PuTTY
 
 ##### Using WSL
+
+* [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
+* In a command prompt, run wsl
 
 #### With Linux as Host
 
