@@ -69,6 +69,30 @@ If you see a line similar to the following, the ssh server is running:
 
 `964 ?       00:00:00 sshd`
 
+As a last step, run the following command:
+
+`ip addr show`
+
+You should see output similar to the following:
+
+```
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: wlan0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP group default qlen 1000
+    link/ether b8:27:eb:64:aa:f2 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.200.67/24 brd 192.168.200.255 scope global dynamic noprefixroute wlan0
+       valid_lft 83935sec preferred_lft 83935sec
+    inet6 fe80::2d24:987c:9826:8793/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever192.168.200.67
+```
+
+Make a note of the "inet" address under wlan0. In the example above, the address is `192.168.200.67`. Your address will most likely be different. You will need this address later when connecting to the Raspberry Pi with ssh.
+
+
 _NOTE_
 If you are not in the United Kingdom (UK) and you are surprised that some of the keys on the keyboard give you an unexpected value, do the following:
 * run `sudo raspi-config` again.
@@ -96,6 +120,11 @@ Windows doesn't come with a built-in SSH client, so one needs to be installed. W
 
 * [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
 * In a command prompt, run wsl
+* To connect to the Raspberry Pi, run the following in the WSL command window:
+
+`> ssh <user name>@<ip address>`
+
+where <user name> is the user name you previously chose, and <ip address> is the ip address you noted above.
 
 #### With Linux as Host
 
