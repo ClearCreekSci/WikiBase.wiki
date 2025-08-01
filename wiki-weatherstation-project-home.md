@@ -1,3 +1,7 @@
 * [Bill of Materials](wiki-weatherstation-bill-of-materials)
-* [How to Setup Raspberry Pi Zero](wiki-howto-setup-raspberry-pi-zero)
+* How to Setup Raspberry Pi Zero
+  * [Using Windows PC](wiki-howto-setup-raspberry-pi-zero)
+  * [Using MacOS](wiki-howto-setup-raspberry-pi-zero_macos)
+  * [Using Debian, Ubuntu and derivatives](wiki-howto-setup-raspberry-pi-zero-debian)
+  * [Using other Linux distro](wiki-howto-setup-raspberry-pi-zero-linux)
 * [Wiring Diagram](raspberry_pi_zero_to_bme280_wiring)
