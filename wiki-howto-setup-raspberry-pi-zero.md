@@ -14,11 +14,6 @@ Things you will need:
 
 General instructions for setting up different versions Raspberry Pi can be found on the [official Raspberry Pi website](https://www.raspberrypi.com/documentation/computers/getting-started.html). You may find those instructions useful as you go through the Clear Creek Scientific specific instructions that follow. This document walks you through the following steps:
 
-* [Download and install the Raspberry Pi Imager software](#download-and-install-the-raspberry-pi-imager-software) on your Windows computer.
-* Use the Imager software to [download, configure and install the correct Raspberry Pi operating system](#install-the-operating-system-on-the-micro-sd-card) on a micro SD card.
-* Use the micro SD card to boot the Raspberry Pi
-
-
 ## Download and Install the Raspberry Pi Imager software
 
 * Visit the [Raspberry Pi software](https://www.raspberrypi.com/software/) website to download the Raspberry Pi Imager application to your Windows PC.
