@@ -1,4 +1,4 @@
-# Setting up the Raspberry Pi Zero using non-debian derived Linux distro
+# Setting up the Raspberry Pi Zero using a non-Debian derived Linux distro
 
 Things you will need:
 
