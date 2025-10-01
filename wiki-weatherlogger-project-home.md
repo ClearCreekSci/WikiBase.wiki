@@ -1,6 +1,6 @@
 * [Bill of Materials](wiki-weatherlogger-bill-of-materials)
 * How to Setup Raspberry Pi Zero
-  * [Requirements](wiki-requirements-to-setup-rasbperry-pi-zero)
+  * [General Setup](wiki-requirements-to-setup-rasbperry-pi-zero)
   * [Using Windows PC](wiki-howto-setup-raspberry-pi-zero)
   * [Using macOS](wiki-howto-setup-raspberry-pi-zero_macos)
   * [Using Debian, Ubuntu and derivatives](wiki-howto-setup-raspberry-pi-zero-debian)
