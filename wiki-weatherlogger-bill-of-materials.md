@@ -2,6 +2,8 @@
 
 ## Bill of Materials
 
+The following components or their equivalents are needed to create a Clear Creek Scientific Weather Logger:
+
 |Manufacturer|Model|Description|Quantity|Example|
 |------------|-----|-----------|--------|-------|
 |Raspberry Pi|Zero WH|Single-board computer with wireless and headers|1|https://www.microcenter.com/product/502843/raspberry-pi-zero-wh-with-pre-soldered-headers|
