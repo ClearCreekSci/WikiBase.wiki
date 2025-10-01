@@ -1,6 +1,12 @@
 # Additional Requirements
 
-Once you have purchased the items on the corresponding bill of materials for your project, you will need to install an operating system on the SD card and set some configuration options. You will need access to a computer monitor with an HDMI connector as well as a standard keyboard. The following additional items are also required:
+Once you have purchased the items on the corresponding bill of materials for your project, you will need to install an operating system on the SD card and set some configuration options. You will need access to the following:
+
+* A personal computer running Windows, macOS or Linux
+* A computer monitor with an HDMI connector
+* A computer keyboard.
+
+The following additional items are also required:
 
 
 |Manufacturer|Model|Description|Quantity|Example|Notes|
