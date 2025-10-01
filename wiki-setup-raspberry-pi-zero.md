@@ -1,4 +1,3 @@
-{{ TOC }}
 
 # Additional Requirements
 
