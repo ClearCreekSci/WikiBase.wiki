@@ -9,6 +9,9 @@ Once you have purchased the items on the corresponding bill of materials for you
 |Multiple|HDMI to HDMI-mini|Adapter to connect a video monitor to the Raspberry Pi|1|https://www.microcenter.com/product/690852/raspberry-pi-mini-hdmi-male-to-hdmi-female-05-ft||
 |Multiple|OTG Cable micro-USB|Adapter to connect a keyboard to the Raspberry Pi|1|https://www.microcenter.com/product/624026/inland-micro-usb-(type-b)-male-to-usb-20-(type-a)-female-slim-otg-adaptor-for-smartphone-or-tablet-6-in-black||
 
+
+General instructions for setting up different versions Raspberry Pi can be found on the [official Raspberry Pi website](https://www.raspberrypi.com/documentation/computers/getting-started.html). You may find those instructions useful as you go through the Clear Creek Scientific specific instructions that follow.
+
 # Installing the Raspberry Pi operating system using a Windows PC
 
 ## Download and Install the Raspberry Pi Imager software
