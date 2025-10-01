@@ -20,10 +20,10 @@ The following additional items are also required:
 
 General instructions for setting up different versions of the Raspberry Pi can be found on the [official Raspberry Pi website](https://www.raspberrypi.com/documentation/computers/getting-started.html). You may find those instructions useful as you go through the Clear Creek Scientific specific instructions that follow.
 
-* [Using Windows PC](installing-the-raspberry-pi-operating-system-using-a-windows-pc)
-* [Using macOS](installing-the-raspberry-pi-operating-system-using-an-apple-computer)
-* [Using Debian, Ubuntu or another Debian derivative](installing-the-raspberry-pi-operating-system-using-a-debian-pc)
-* [Using another Linux distribution](installing-the-raspberry-pi-operating-system-using-another-linux-distribution)
+* [Using Windows PC](#installing-the-raspberry-pi-operating-system-using-a-windows-pc)
+* [Using macOS](#installing-the-raspberry-pi-operating-system-using-an-apple-computer)
+* [Using Debian, Ubuntu or another Debian derivative](#installing-the-raspberry-pi-operating-system-using-a-debian-pc)
+* [Using another Linux distribution](#installing-the-raspberry-pi-operating-system-using-another-linux-distribution)
 
 # Installing the Raspberry Pi operating system using a Windows PC
 
