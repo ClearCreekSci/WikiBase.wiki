@@ -67,7 +67,7 @@ Before completing the following steps, insert the micro SD card into the USB ada
   * On the "General" tab (default), 
     * Set the hostname for the Raspberry Pi. The name can't contain any punctuation or spaces, other than a hyphen '-'. The hostname you set here will be the name that shows up when searching for the Raspberry Pi with a Bluetooth scan. Make the name something you'll remember, like "weather-station".
     * Choose a user name and password. We suggest using a strong password for security and storing the user name and password in a secure location in case you forget them and have to repeat the above steps.
-    * Configure the wireless LAN to match your local wifi settings, including the country code.
+    * Configure the wireless LAN to match your local wifi settings, including the country code. Although the imager program offers to configure the LAN settings from the values on your Apple computer, that option doesn't always work, so it is best to configure them manually.
     * If desired, set the other values
   * On the "Services" tab
     * Check the "Enable SSH" box
