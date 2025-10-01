@@ -20,6 +20,11 @@ The following additional items are also required:
 
 General instructions for setting up different versions of the Raspberry Pi can be found on the [official Raspberry Pi website](https://www.raspberrypi.com/documentation/computers/getting-started.html). You may find those instructions useful as you go through the Clear Creek Scientific specific instructions that follow.
 
+[Using Windows PC](installing-the-raspberry-pi-operating-system-using-a-windows-pc)
+[Using macOS](installing-the-raspberry-pi-operating-system-using-an-apple-computer)
+[Using Debian, Ubuntu or another Debian derivative](installing-the-raspberry-pi-operating-system-using-a-debian-pc)
+[Using another Linux distribution](installing-the-raspberry-pi-operating-system-using-another-linux-distribution)
+
 # Installing the Raspberry Pi operating system using a Windows PC
 
 ## Download and Install the Raspberry Pi Imager software
@@ -53,7 +58,7 @@ Before completing the following steps, insert the micro SD card into the USB ada
 Once the operating system is written to the micro SD card, remove it from the PC and insert it into the Raspberry Pi. Congratulations! Your Raspberry Pi is now ready to install the Clear Creek Scientific software of your choice.
 
 
-# Installing  the Raspberry Pi operating system using a macOS
+# Installing  the Raspberry Pi operating system using an Apple computer
 
 You will use your Apple computer to download an operating system image and write it to the micro SD card
 
@@ -86,9 +91,7 @@ Before completing the following steps, insert the micro SD card into the USB ada
 Once the operating system is written to the micro SD card, remove it from the PC and insert it into the Raspberry Pi. Congratulations! Your Raspberry Pi is now ready to install the Clear Creek Scientific software of your choice.
 
 
-
-
-# Installing  the Raspberry Pi operating system using Debian, Ubuntu or other Debian derivatives
+# Installing  the Raspberry Pi operating system using Debian PC
 
 You will use your Debian-based computer to download an operating system image and write it to the micro SD card
 
