@@ -1,4 +1,4 @@
-{{ content | toc }}
+{{ toc }}
 
 # Additional Requirements
 
