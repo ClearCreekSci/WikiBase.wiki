@@ -1,3 +1,5 @@
+<-- [Back to weather logger project home](https://github.com/ClearCreekSci/WikiBase/wiki/wiki-weatherlogger-project-home)
+
 ## Bill of Materials
 
 |Manufacturer|Model|Description|Quantity|Example|
@@ -9,3 +11,4 @@
 |Adafruit|STEMMA QT/Qwiic JST SH 4-pin Cable 1 mm pitch with Female Sockets|Connector|1|https://www.adafruit.com/product/4397|
 |Multiple|Female-to-female jumper wires|Optional: use instead of the STEMMA QT/Qwiic connector|4|https://www.adafruit.com/product/1950|
 
+<-- [Back to weather logger project home](https://github.com/ClearCreekSci/WikiBase/wiki/wiki-weatherlogger-project-home)
