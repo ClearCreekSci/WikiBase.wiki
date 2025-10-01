@@ -5,14 +5,14 @@ The Raspberry Pi requires some setup before it is able to be used for Clear Cree
 
 Things you will need:
 
-|Manufacturer|Model|Description|Quantity|Example|
-|------------|-----|-----------|--------|-------|
-|Raspberry Pi|Zero WH or Zero 2 WH|Single-board computer with wireless and headers|1|https://www.microcenter.com/product/502843/raspberry-pi-zero-wh-with-pre-soldered-headers|
-|Raspberry Pi|12.5 W|Micro USB Power Supply (or equivalent)|1|https://www.raspberrypi.com/products/micro-usb-power-supply/|
-|Multiple|At least 32 GB|Micro-SD card|1|https://www.microcenter.com/product/675340/sandisk-32gb-ultra-sdxc-class-10-u1-flash-memory-card|
+|Manufacturer|Model|Description|Quantity|Example|Notes|
+|------------|-----|-----------|--------|-------|-----|
+|Raspberry Pi|Zero WH or Zero 2 WH|Single-board computer with wireless and headers|1|https://www.microcenter.com/product/502843/raspberry-pi-zero-wh-with-pre-soldered-headers|If you feel comfortable soldering, you can leave off the headers|
+|Raspberry Pi|12.5 W|Micro USB Power Supply (or equivalent)|1|https://www.raspberrypi.com/products/micro-usb-power-supply/||
+|Multiple|At least 32 GB|Micro-SD card|1|https://www.microcenter.com/product/675340/sandisk-32gb-ultra-sdxc-class-10-u1-flash-memory-card||
 |Multiple|USB to Micro SD|Adapter to read Micro SD card using USB|1|https://www.newegg.com/wavlink-cr3002-2-in-1/p/0DS-00AV-00004|
-|Multiple|HDMI to HDMI-mini|Adapter to connect a video monitor to the Raspberry Pi|1|https://www.microcenter.com/product/690852/raspberry-pi-mini-hdmi-male-to-hdmi-female-05-ft|
-|Multiple|OTG Cable micro-USB|Adapter to connect a keyboard to the Raspberry Pi|1|https://www.microcenter.com/product/624026/inland-micro-usb-(type-b)-male-to-usb-20-(type-a)-female-slim-otg-adaptor-for-smartphone-or-tablet-6-in-black|
+|Multiple|HDMI to HDMI-mini|Adapter to connect a video monitor to the Raspberry Pi|1|https://www.microcenter.com/product/690852/raspberry-pi-mini-hdmi-male-to-hdmi-female-05-ft||
+|Multiple|OTG Cable micro-USB|Adapter to connect a keyboard to the Raspberry Pi|1|https://www.microcenter.com/product/624026/inland-micro-usb-(type-b)-male-to-usb-20-(type-a)-female-slim-otg-adaptor-for-smartphone-or-tablet-6-in-black||
 
 General instructions for setting up different versions Raspberry Pi can be found on the [official Raspberry Pi website](https://www.raspberrypi.com/documentation/computers/getting-started.html). You may find those instructions useful as you go through the Clear Creek Scientific specific instructions that follow. This document walks you through the following steps:
 
