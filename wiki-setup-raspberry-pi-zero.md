@@ -82,10 +82,7 @@ Once the operating system is written to the micro SD card, remove it from the PC
 
 # Installing  the Raspberry Pi operating system using Debian, Ubuntu or other Debian derivatives
 
-* [Download and install the Raspberry Pi Imager software](#download-and-install-the-raspberry-pi-imager-software) on your PC.
-* Use the Imager software to [download, configure and install the correct Raspberry Pi operating system](#install-the-operating-system-on-the-micro-sd-card) on a micro SD card.
-* Use the micro SD card to boot the Raspberry Pi
-
+You will use your Debian-based computer to download an operating system image and write it to the micro SD card
 
 ## Download and Install the Raspberry Pi Imager software
 
@@ -114,7 +111,6 @@ Before completing the following steps, insert the micro SD card into the USB ada
 * Click "YES" to continue and allow the operating system to be installed on the card.
 
 Once the operating system is written to the micro SD card, remove it from the PC and insert it into the Raspberry Pi. Congratulations! Your Raspberry Pi is now ready to install the Clear Creek Scientific software of your choice.
-
 
 
 # Installing the Raspberry Pi operating system using another Linux distribution
