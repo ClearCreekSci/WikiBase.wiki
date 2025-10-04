@@ -1,5 +1,5 @@
 * Projects
-  * [WeatherLogger](wiki-weatherlogger-project-home)
+  * [WeatherLogger](https://github.com/ClearCreekSci/CcsWeatherDataLogger)
 
 
 
