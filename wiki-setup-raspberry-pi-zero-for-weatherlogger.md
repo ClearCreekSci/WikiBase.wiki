@@ -1,4 +1,4 @@
-<-- [Back to weather logger project home](https://github.com/ClearCreekSci/WikiBase/wiki/wiki-weatherlogger-project-home)
+<-- [Back to weather logger project electronics](https://github.com/ClearCreekSci/CcsWeatherDataLogger/tree/main/electronics)
 
 # Additional Requirements
 
@@ -223,4 +223,4 @@ You should see output similar to the following:
 
 Make a note of the IP (inet) address under wlan0. In the example above, the IP address is `192.168.200.67`. Your address will most likely be different. You will need this address later when connecting to the Raspberry Pi with ssh. Congratulations! Your Raspberry Pi is now ready to install the Clear Creek Scientific software of your choice.
 
-<-- [Back to weather logger project home](https://github.com/ClearCreekSci/WikiBase/wiki/wiki-weatherlogger-project-home)
+<-- [Back to weather logger project electronics](https://github.com/ClearCreekSci/CcsWeatherDataLogger/tree/main/electronics)
