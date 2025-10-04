@@ -95,9 +95,9 @@ Before completing the following steps, insert the micro SD card into the USB ada
 Once the operating system is written to the micro SD card, remove it from the PC and insert it into the Raspberry Pi. Congratulations! Your Raspberry Pi is now ready to install the Clear Creek Scientific software of your choice.
 
 
-# Installing the Raspberry Pi operating system using a Debian PC
+# Installing the Raspberry Pi operating system using a Debian-based PC (includes Ubuntu etc.)
 
-You will use your Debian-based computer to download an operating system image and write it to the micro SD card
+You will use your Debian-based computer to download an operating system image and write it to the micro SD card.
 
 ## Download and Install the Raspberry Pi Imager software
 
@@ -130,7 +130,17 @@ Once the operating system is written to the micro SD card, remove it from the PC
 
 # Installing the Raspberry Pi operating system using another Linux distribution
 
-Insert the micro SD card into the USB adapter and insert the USB adapter into a free USB slot on the Linux computer.
+You will use your Linux-based computer to download an operating system image and write it to the micro SD card.
+
+Download the [Raspberry Pi OS Lite 32-bit](https://www.raspberrypi.com/software/operating-systems/) image from the Raspberry Pi web site.
+
+If the downloaded image name ends with `.xz`, decompress the image with the following command:
+
+`xz -d <image file name>`
+
+If xz is not installed in your distribution, or the image was compressed using a different format than xz, you will need to read your distribution documentation to see how to decompress the image.
+
+After downloading the image file, insert the micro SD card into the USB adapter and insert the USB adapter into a free USB slot on the Linux computer.
 
 Run the `dmesg` command to see the device to which the sd card is assigned. Some distributions require you to run dmesg as root. You should see something similar to the following:
 
@@ -148,15 +158,7 @@ Run the `dmesg` command to see the device to which the sd card is assigned. Some
 [1561491.767865] sd 6:0:0:0: [sdg] Attached SCSI removable disk
 ```
 
-The above lines indicate that the micro SD card is assigned to `/dev/sdg`. Your SD card may be assigned to a different device name
-
-Download the [Raspberry Pi OS Lite 32-bit](https://www.raspberrypi.com/software/operating-systems/) image from the Raspberry Pi web site.
-
-If the image name ends with `.xz`, decompress the image with the following command:
-
-`xz -d <image file name>`
-
-If xz is not installed in your distribution, or the image was compressed using a different format than xz, you will need to read your distribution documentation to see how to decompress the image.
+The above lines indicate that the micro SD card is assigned to `/dev/sdg`. Your SD card will probably be assigned to a different device name, depending on the number of devices connected to your computer.
 
 Run the command `mount` and look through the output to see if the device to which your SD card was assigned is listed. New cards, without an operating system, should not show up in the list. If you do see your SD card in the list, unmount it using the following command:
 
