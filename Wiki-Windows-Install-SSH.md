@@ -1,7 +1,7 @@
 # Installing SSH on Windows
 
 
-Windows doesn't come with a built-in SSH client, so one needs to be installed. We suggest either downloading and installing [Putty](https://www.putty.org/) or activating the Windows Subsytem for Linux (WSL) to use the native SSH client contained therein.
+Windows doesn't come with a built-in SSH client, so one needs to be installed. We suggest either downloading and installing Putty or activating the Windows Subsytem for Linux (WSL) to use the native SSH client contained therein.
 
 ## Installing PuTTY
 
